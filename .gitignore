@@ -1,0 +1,19 @@
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+private/
+# Local dependencies, caches, logs and build output
+node_modules/
+__pycache__/
+.venv/
+.pytest_cache/
+coverage/
+dist/
+build/
+*.log
+.DS_Store
+Thumbs.db
