@@ -2,15 +2,15 @@
 
 **Neurodivergent-friendly Project Management**
 
-NHF es un sistema de apoyo y compensación de las funciones ejecutivas, diseñado prioritariamente para perfiles AuTDAH. Combina externalización cognitiva, representación visoespacial, gestión dinámica de acciones e inteligencia artificial adaptativa, preservando la autonomía de la usuaria.
+NHF es un sistema de gestión y apoyo a las funciones ejecutivas con dos líneas: **NHF Basic**, para gestión convencional, y **NHF Symbiotic**, para co-gestión humano-IA voluntaria, prioritariamente para personas divergentes, en particular perfiles AuTDAH. Combina externalización cognitiva, representación visoespacial, gestión dinámica de acciones e inteligencia artificial adaptativa, preservando la autonomía de la usuaria.
 
 Sus componentes incluyen Dynamic Focus, Self-Care, Routine Assistant, Active Support, Flow Engine e Intelligent Flow.
 
 ## Estado
 
 - [x] Conceptualización.
-- [x] Scope v0.3 aprobado (31/12/2026).
-- [ ] Arquitectura funcional.
+- [x] Scope v0.4 aprobado (02/01/2027).
+- [x] Architecture v0.2 aprobada (02/01/2027).
 - [ ] Modelo de datos.
 - [ ] Threat Modeling y diseño de seguridad.
 - [ ] Desarrollo y validación del prototipo.
@@ -19,8 +19,8 @@ Sus componentes incluyen Dynamic Focus, Self-Care, Routine Assistant, Active Sup
 
 | Documento | Estado |
 |---|---|
-| [Scope v0.3](docs/scope/NHF_Scope_v0.3.md) | Aprobado; edición pública |
-| [Arquitectura funcional](docs/architecture/README.md) | Pendiente |
+| [Scope v0.4](docs/scope/NHF_Scope_v0.4.md) | Aprobado; edición pública |
+| [Architecture v0.2](docs/architecture/NHF_Architecture_v0.2.md) | Aprobada |
 | [Modelo de datos](docs/data-model/README.md) | Pendiente |
 | [Seguridad y Threat Modeling](docs/security/README.md) | Pendiente |
 | [Decisiones de arquitectura](docs/decisions/README.md) | Pendiente |

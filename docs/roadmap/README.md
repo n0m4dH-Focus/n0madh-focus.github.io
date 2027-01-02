@@ -5,9 +5,9 @@ Secuencia inicial de fases. El alcance detallado y los criterios de aceptación 
 | Fase | Estado |
 |---|---|
 | Conceptualización | Completada |
-| [Scope v0.3](../scope/NHF_Scope_v0.3.md) | Aprobado |
-| [Arquitectura funcional](../architecture/README.md) | Siguiente fase |
-| [Modelo de datos](../data-model/README.md) | Pendiente |
+| [Scope v0.4](../scope/NHF_Scope_v0.4.md) | Aprobado |
+| [Architecture v0.2](../architecture/NHF_Architecture_v0.2.md) | Aprobada |
+| [Modelo de datos](../data-model/README.md) | Siguiente fase |
 | [Threat Modeling y diseño de seguridad](../security/README.md) | Pendiente |
 | Desarrollo del prototipo | Pendiente |
 | Pruebas y validación | Pendiente |
