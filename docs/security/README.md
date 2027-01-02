@@ -2,7 +2,7 @@
 
 **Estado:** pendiente de diseño y validación.
 
-Referencia normativa: [Scope v0.3](../scope/NHF_Scope_v0.3.md).
+Referencias: [Scope v0.4](../scope/NHF_Scope_v0.4.md), [Architecture v0.2](../architecture/NHF_Architecture_v0.2.md) y [Data Model v0.1](../data-model/NHF_Data_Model_v0.1.md).
 
 Aquí se documentarán los activos, los flujos de datos, los límites de confianza, las amenazas, los riesgos y los controles, junto con evidencias de validación que puedan publicarse de forma segura.
 

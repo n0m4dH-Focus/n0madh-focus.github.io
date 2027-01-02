@@ -11,7 +11,8 @@ Sus componentes incluyen Dynamic Focus, Self-Care, Routine Assistant, Active Sup
 - [x] Conceptualización.
 - [x] Scope v0.4 aprobado (02/01/2027).
 - [x] Architecture v0.2 aprobada (02/01/2027).
-- [ ] Modelo de datos.
+- [x] Data Model v0.1 aprobado (02/01/2027).
+- [ ] Inventario formal de activos.
 - [ ] Threat Modeling y diseño de seguridad.
 - [ ] Desarrollo y validación del prototipo.
 
@@ -21,7 +22,7 @@ Sus componentes incluyen Dynamic Focus, Self-Care, Routine Assistant, Active Sup
 |---|---|
 | [Scope v0.4](docs/scope/NHF_Scope_v0.4.md) | Aprobado; edición pública |
 | [Architecture v0.2](docs/architecture/NHF_Architecture_v0.2.md) | Aprobada |
-| [Modelo de datos](docs/data-model/README.md) | Pendiente |
+| [Data Model v0.1](docs/data-model/NHF_Data_Model_v0.1.md) | Aprobado |
 | [Seguridad y Threat Modeling](docs/security/README.md) | Pendiente |
 | [Decisiones de arquitectura](docs/decisions/README.md) | Pendiente |
 | [Roadmap](docs/roadmap/README.md) | Fases iniciales |
